@@ -1,6 +1,6 @@
 {
   "name": "@taplio/n8n-nodes-taplio",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "n8n nodes for Taplio: draft, schedule and publish LinkedIn posts, find posts and comments to engage with, queue likes, comments and connection requests, search leads and read analytics.",
   "license": "MIT",
   "homepage": "https://github.com/TaplioOfficial/n8n-nodes-taplio#readme",
