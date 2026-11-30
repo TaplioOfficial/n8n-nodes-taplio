@@ -1,0 +1,58 @@
+{
+  "name": "@taplio/n8n-nodes-taplio",
+  "version": "0.1.0",
+  "description": "n8n nodes for Taplio: draft, schedule and publish LinkedIn posts, find posts and comments to engage with, queue likes, comments and connection requests, search leads and read analytics.",
+  "license": "MIT",
+  "homepage": "https://github.com/TaplioOfficial/n8n-nodes-taplio#readme",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "taplio",
+    "linkedin"
+  ],
+  "author": {
+    "name": "Taplio",
+    "url": "https://taplio.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TaplioOfficial/n8n-nodes-taplio.git"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "build:watch": "tsc --watch",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/TaplioApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Taplio/Taplio.node.js",
+      "dist/nodes/TaplioTrigger/TaplioTrigger.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "0.58.9",
+    "eslint": "9.32.0",
+    "n8n-workflow": "^2.49.7",
+    "prettier": "3.6.2",
+    "release-it": "^21.1.0",
+    "typescript": "5.9.2"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "bugs": {
+    "url": "https://github.com/TaplioOfficial/n8n-nodes-taplio/issues"
+  }
+}
