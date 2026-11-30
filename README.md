@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TaplioOfficial/n8n-nodes-taplio/main/assets/taplio-logo.png" width="96" height="96" alt="Taplio logo">
+</p>
+
 # @taplio/n8n-nodes-taplio
 
 This is an n8n community node package for [Taplio](https://taplio.com). It lets you use Taplio in your n8n workflows to write, schedule and engage on LinkedIn.
