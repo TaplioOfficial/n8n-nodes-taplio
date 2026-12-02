@@ -87,7 +87,7 @@ Tested with n8n 2.49. Requires n8n 1.0 or later.
 
 - [n8n community nodes documentation](https://docs.n8n.io/integrations/#community-nodes)
 - [Taplio API reference (OpenAPI)](https://api.taplio.com/v1.json)
-- [How to access and use the Taplio API](https://intercom.help/TaplioAndTweetHunter/en/articles/15806126-how-to-access-and-use-the-taplio-api)
+- [How to access and use the Taplio API](https://intercom.help/taplio/en/articles/17781389-how-to-access-and-use-the-taplio-api)
 
 ## License
 
